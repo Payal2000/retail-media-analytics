@@ -1,0 +1,22 @@
+retail_media:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth  # Uses `gcloud auth application-default login`
+      project: "{{ env_var('GCP_PROJECT_ID') }}"
+      dataset: "{{ env_var('BQ_DATASET_STAGING', 'retail_media_dev') }}"
+      location: "{{ env_var('GCP_REGION', 'us-central1') }}"
+      threads: 4
+      timeout_seconds: 300
+      retries: 1
+
+    prod:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('GCP_PROJECT_ID') }}"
+      dataset: retail_media
+      location: "{{ env_var('GCP_REGION', 'us-central1') }}"
+      threads: 8
+      timeout_seconds: 600
+      retries: 3

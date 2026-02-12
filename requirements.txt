@@ -1,0 +1,25 @@
+# Core
+google-cloud-pubsub==2.21.1
+google-cloud-bigquery==3.20.1
+google-cloud-bigquery-storage==2.24.0
+
+# dbt
+dbt-core==1.7.13
+dbt-bigquery==1.7.7
+
+# Airflow (installed via Docker image, listed for reference)
+# apache-airflow==2.8.3
+# apache-airflow-providers-google==10.16.0
+
+# Data Generation
+faker==24.4.0
+numpy==1.26.4
+
+# Testing
+pytest==8.1.1
+pytest-mock==3.14.0
+
+# Utilities
+python-dotenv==1.0.1
+structlog==24.1.0
+click==8.1.7

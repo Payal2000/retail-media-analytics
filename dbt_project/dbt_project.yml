@@ -1,0 +1,42 @@
+name: 'retail_media'
+version: '1.0.0'
+config-version: 2
+
+profile: 'retail_media'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Model-level configurations
+models:
+  retail_media:
+    +materialized: view
+
+    staging:
+      +materialized: view
+      +schema: staging
+
+    intermediate:
+      +materialized: ephemeral
+
+    marts:
+      +materialized: table
+      +schema: marts
+
+# Seed configurations
+seeds:
+  retail_media:
+    +schema: seeds
+
+# Variable defaults
+vars:
+  attribution_window_hours: 24
+  lookback_days: 90

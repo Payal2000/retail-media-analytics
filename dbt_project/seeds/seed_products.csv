@@ -1,0 +1,21 @@
+product_id,product_name,category,price_usd
+prd_0000,ProBook Laptop 15,laptops,899.99
+prd_0001,UltraPhone X12,smartphones,699.99
+prd_0002,NoiseCancel Pro Buds,headphones,149.99
+prd_0003,Organic Trail Mix,snacks,8.99
+prd_0004,Cold Brew Coffee 12pk,beverages,24.99
+prd_0005,Classic Oxford Shirt,shirts,59.99
+prd_0006,CloudWalk Running Shoes,shoes,129.99
+prd_0007,Ergonomic Desk Chair,furniture,349.99
+prd_0008,Vitamin C Serum,skincare,28.99
+prd_0009,Daily Multivitamin 90ct,supplements,19.99
+prd_0010,Marathon Training Shorts,running_gear,44.99
+prd_0011,Strategy Board Game Deluxe,board_games,39.99
+prd_0012,All-Weather Floor Mats,car_accessories,79.99
+prd_0013,B-Complex Vitamins,vitamins,14.99
+prd_0014,Premium Kibble 30lb,dog_food,54.99
+prd_0015,Wireless Gaming Mouse,laptops,69.99
+prd_0016,Phone Screen Protector 3pk,smartphones,12.99
+prd_0017,Studio Monitor Headphones,headphones,199.99
+prd_0018,Protein Bar Variety 24pk,snacks,32.99
+prd_0019,Sparkling Water 24pk,beverages,15.99

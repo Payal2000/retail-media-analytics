@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: stg_impressions
+    description: "Cleaned and typed impression events. One row per ad impression served."
+    columns:
+      - name: impression_id
+        description: "Primary key"
+        tests:
+          - not_null
+          - unique
+      - name: event_timestamp
+        tests: [not_null]
+      - name: campaign_id
+        tests: [not_null]
+      - name: device_type
+        tests:
+          - accepted_values:
+              values: ['desktop', 'mobile', 'tablet', 'ctv']
+
+  - name: stg_clicks
+    description: "Cleaned click events. One row per ad click."
+    columns:
+      - name: click_id
+        description: "Primary key"
+        tests:
+          - not_null
+          - unique
+      - name: impression_id
+        description: "FK to stg_impressions"
+        tests: [not_null]
+
+  - name: stg_conversions
+    description: "Cleaned conversion events. One row per attributed purchase."
+    columns:
+      - name: conversion_id
+        description: "Primary key"
+        tests:
+          - not_null
+          - unique
+      - name: attribution_type
+        tests:
+          - accepted_values:
+              values: ['click_through', 'view_through']
+
+  - name: stg_campaigns
+    description: "Campaign dimension from seed data"
+    columns:
+      - name: campaign_id
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_products
+    description: "Product dimension from seed data"
+    columns:
+      - name: product_id
+        tests:
+          - not_null
+          - unique

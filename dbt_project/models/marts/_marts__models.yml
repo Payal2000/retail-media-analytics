@@ -1,0 +1,56 @@
+version: 2
+
+models:
+  - name: fct_ad_performance
+    description: >
+      Impression-grain fact table with enriched click and conversion data.
+      The most granular analytical table in the warehouse.
+    columns:
+      - name: ad_performance_key
+        description: "Surrogate key"
+        tests: [not_null, unique]
+      - name: impression_id
+        tests: [not_null, unique]
+      - name: spend_usd
+        tests:
+          - not_null
+      - name: revenue_usd
+        tests:
+          - not_null
+
+  - name: fct_campaign_daily
+    description: >
+      Campaign-day grain aggregate fact table. Pre-computed KPIs
+      for dashboards and trend analysis.
+    columns:
+      - name: campaign_id
+        tests: [not_null]
+      - name: event_date
+        tests: [not_null]
+      - name: click_through_rate
+        description: "CTR = clicks / impressions"
+      - name: roas
+        description: "Return on ad spend = revenue / spend"
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns:
+            - campaign_id
+            - event_date
+
+  - name: dim_campaigns
+    description: "Campaign dimension with lifetime performance summary"
+    columns:
+      - name: campaign_id
+        tests: [not_null, unique]
+
+  - name: dim_products
+    description: "Product dimension with ad performance summary"
+    columns:
+      - name: product_id
+        tests: [not_null, unique]
+
+  - name: dim_advertisers
+    description: "Advertiser dimension with portfolio metrics"
+    columns:
+      - name: advertiser_id
+        tests: [not_null, unique]

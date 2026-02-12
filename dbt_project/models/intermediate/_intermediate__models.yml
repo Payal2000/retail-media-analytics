@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: int_click_through
+    description: "Impressions joined with clicks. One row per impression with click data if available."
+    columns:
+      - name: impression_id
+        tests:
+          - not_null
+          - unique
+
+  - name: int_attributed_conversions
+    description: "Full-funnel view: impressions + clicks + conversions with attribution."
+    columns:
+      - name: impression_id
+        tests:
+          - not_null
+          - unique

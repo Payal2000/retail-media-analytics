@@ -1,0 +1,26 @@
+campaign_id,advertiser_id,campaign_name,bid_strategy,daily_budget_usd,start_date,end_date
+cmp_0000,adv_0000,TechNova - Laptop Launch Q1,cpc,2500.00,2025-01-01,2025-03-31
+cmp_0001,adv_0000,TechNova - Phone Accessories,cpm,1200.00,2025-01-15,2025-04-15
+cmp_0002,adv_0001,FreshCart - Weekly Deals,cpc,800.00,2025-01-01,2025-12-31
+cmp_0003,adv_0001,FreshCart - Organic Products,cpa,1500.00,2025-02-01,2025-05-31
+cmp_0004,adv_0002,UrbanThread - Spring Collection,cpc,3000.00,2025-03-01,2025-05-31
+cmp_0005,adv_0002,UrbanThread - Clearance Sale,cpm,500.00,2025-01-10,2025-02-28
+cmp_0006,adv_0003,HomeNest - New Arrivals,cpc,600.00,2025-01-01,2025-06-30
+cmp_0007,adv_0003,HomeNest - Garden Season,cpa,900.00,2025-03-15,2025-07-31
+cmp_0008,adv_0004,GlowUp - Skincare Routine,cpc,2000.00,2025-01-01,2025-04-30
+cmp_0009,adv_0004,GlowUp - Valentine Gifts,cpm,1800.00,2025-01-20,2025-02-15
+cmp_0010,adv_0005,PeakForm - Running Gear,cpc,1100.00,2025-01-01,2025-06-30
+cmp_0011,adv_0005,PeakForm - Gym Equipment,cpa,700.00,2025-02-01,2025-08-31
+cmp_0012,adv_0006,PlayBox - Holiday Toys,cpc,400.00,2025-01-01,2025-03-31
+cmp_0013,adv_0006,PlayBox - Board Games Night,cpm,300.00,2025-01-15,2025-04-15
+cmp_0014,adv_0007,AutoDrive - Winter Tires,cpc,950.00,2025-01-01,2025-03-15
+cmp_0015,adv_0007,AutoDrive - Car Care Kits,cpa,650.00,2025-02-01,2025-05-31
+cmp_0016,adv_0008,VitalLife - Supplements,cpc,1700.00,2025-01-01,2025-12-31
+cmp_0017,adv_0008,VitalLife - Fitness Trackers,cpm,2200.00,2025-01-10,2025-06-30
+cmp_0018,adv_0009,PawPal - Premium Dog Food,cpc,500.00,2025-01-01,2025-06-30
+cmp_0019,adv_0009,PawPal - Cat Essentials,cpc,350.00,2025-02-01,2025-07-31
+cmp_0020,adv_0000,TechNova - Smart Home,cpa,4000.00,2025-02-15,2025-05-15
+cmp_0021,adv_0002,UrbanThread - Sneaker Drop,cpc,2800.00,2025-01-25,2025-04-25
+cmp_0022,adv_0004,GlowUp - Hair Care Line,cpc,1300.00,2025-03-01,2025-06-30
+cmp_0023,adv_0008,VitalLife - Mental Wellness,cpa,1000.00,2025-01-01,2025-12-31
+cmp_0024,adv_0001,FreshCart - Snack Attack,cpm,450.00,2025-01-01,2025-04-30
